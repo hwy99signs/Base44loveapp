@@ -32,7 +32,7 @@ If the CLI doesn't work, you can also:
 ## After Deployment
 
 1. Make sure you've set the secrets in Supabase Dashboard:
-   - `RESEND_API_KEY` = `re_MP9DpeBe_DPZEmDgyaqHcXjoBLEFtdPx4`
+   - `RESEND_API_KEY` = `<YOUR_DOMAIN_RESTRICTED_RESEND_API_KEY>`
    - `ADMIN_EMAIL` = `subscriptions@one2onelove.com`
 
 2. Test the form - when someone joins, you'll receive an email!

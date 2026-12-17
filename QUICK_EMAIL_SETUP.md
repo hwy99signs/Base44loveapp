@@ -10,7 +10,7 @@ Your Resend API key is configured. Now follow these steps:
 
    **Secret 1: RESEND_API_KEY**
    - Name: `RESEND_API_KEY`
-   - Value: `re_MP9DpeBe_DPZEmDgyaqHcXjoBLEFtdPx4`
+   - Value: `<YOUR_DOMAIN_RESTRICTED_RESEND_API_KEY>`
 
    **Secret 2: ADMIN_EMAIL**
    - Name: `ADMIN_EMAIL`

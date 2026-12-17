@@ -13,7 +13,7 @@ Before going live, make sure everything is ready:
 - [ ] Database table `waitlist_signups` exists and RLS is disabled
 - [ ] Edge Function `send-waitlist-notifications` is deployed
 - [ ] Supabase secrets are configured:
-  - [ ] `RESEND_API_KEY` = `re_MP9DpeBe_DPZEmDgyaqHcXjoBLEFtdPx4`
+  - [ ] `RESEND_API_KEY` = `<YOUR_DOMAIN_RESTRICTED_RESEND_API_KEY>`
   - [ ] `ADMIN_EMAIL` = `subscriptions@one2onelove.com`
 
 ### 3. Code
